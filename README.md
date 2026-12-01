@@ -77,8 +77,6 @@
   <img alt="GitHub contribution streak for fiksdevploper: current streak, total contributions, and longest streak" src="https://streak-stats.demolab.com/?user=fiksdevploper&theme=default&hide_border=true">
 </picture>
 
-<img src="https://ghstats.dev/api/langs?username=fiksdevploper&theme=tokyonight&hide_border=true&hide_title=true&layout=grid&bg_color=00000000" alt="Top Languages" />
-
 </div>
 
 ---
