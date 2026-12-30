@@ -1,88 +1,28 @@
-<div align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=fiksdevploper"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=fiksdevploper&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=fiksdevploper&mode=dark&v=2026-11-11" width="100%" alt="Muhammad Fikri's repositories as a metro map, one line per language" />
+</picture></a>
 
-<img src="img/unduhan.jpg" alt="Banner profil GitHub Muhammad Fikri, AI/ML Engineering Enthusiast" width="100%">
-
-# Muhammad Fikri
-
-**AI/ML Engineering Enthusiast** · Building intelligent systems, one model at a time.
-
-<a href="https://fiksdev.pages.dev/"><img alt="Website portofolio: fiksdev.pages.dev" src="https://img.shields.io/badge/Website-1F2937?style=for-the-badge&logo=google-chrome&logoColor=white"></a>&nbsp;
-<a href="https://www.linkedin.com/in/muhammad-fikri-b3766a2b1/"><img alt="Profil LinkedIn Muhammad Fikri" src="https://img.shields.io/badge/LinkedIn-1F2937?style=for-the-badge&logo=linkedin&logoColor=white"></a>&nbsp;
-<a href="https://www.instagram.com/sunshinewoon/"><img alt="Instagram sunshinewoon" src="https://img.shields.io/badge/Instagram-1F2937?style=for-the-badge&logo=instagram&logoColor=white"></a>&nbsp;
-<a href="https://www.hackerrank.com/profile/muhammadfikri101"><img alt="Profil HackerRank muhammadfikri101" src="https://img.shields.io/badge/HackerRank-1F2937?style=for-the-badge&logo=hackerrank&logoColor=white"></a>&nbsp;
-<a href="https://huggingface.co/fiksdev"><img alt="Profil Hugging Face fiksdev" src="https://img.shields.io/badge/Hugging%20Face-1F2937?style=for-the-badge&logo=huggingface&logoColor=white"></a>
-
-</div>
-
----
-
-## About Me
-
-- **Role:** ML Engineer Intern in Jakarta, building and deploying classification models in production
-- **Result:** ~89% accuracy on heart disease classification (Extra Trees, scikit-learn Pipeline)
-- **Project:** OncoVision AI, an end-to-end cancer detection system with a live frontend dashboard
-- **Learning:** MLOps: Docker, MLflow, model serving, CI/CD for ML
-- **Location:** Indonesia
-- **Open to:** collaboration on ML and FastAPI projects
-
----
-
-## Tech Stack
- 
-### ML & Data Science
- 
-![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=FFD43B)
-![PyTorch](https://img.shields.io/badge/PyTorch-1F2937?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1F2937?style=flat-square&logo=scikit-learn&logoColor=F7931E)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-1F2937?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![pandas](https://img.shields.io/badge/pandas-1F2937?style=flat-square&logo=pandas&logoColor=E70488)
-![NumPy](https://img.shields.io/badge/NumPy-1F2937?style=flat-square&logo=numpy&logoColor=4DABCF)
-![Jupyter](https://img.shields.io/badge/Jupyter-1F2937?style=flat-square&logo=jupyter&logoColor=F37626)
-![Kaggle](https://img.shields.io/badge/Kaggle-1F2937?style=flat-square&logo=kaggle&logoColor=20BEFF)
- 
-### MLOps & Cloud
- 
-![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=2496ED)
-![MLflow](https://img.shields.io/badge/MLflow-1F2937?style=flat-square&logo=mlflow&logoColor=0194E2)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-1F2937?style=flat-square&logo=googlecloud&logoColor=4285F4)
- 
-### Backend & Databases
- 
-![FastAPI](https://img.shields.io/badge/FastAPI-1F2937?style=flat-square&logo=fastapi&logoColor=009688)
-![Uvicorn](https://img.shields.io/badge/Uvicorn-1F2937?style=flat-square)
-![Pydantic](https://img.shields.io/badge/Pydantic-1F2937?style=flat-square&logo=pydantic&logoColor=E92063)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-1F2937?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-1F2937?style=flat-square&logo=laravel&logoColor=FF2D20)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-1F2937?style=flat-square&logo=mysql&logoColor=white)
-
----
-
-## Certifications
-
-- [Machine Learning Operations (MLOps) untuk AI Generatif](https://www.skills.google/public_profiles/2e118d63-915a-4028-b667-9e57af719b6f/badges/17281299?qlcampaign=gs) (Google)
-- [Innovating with Google Cloud Artificial Intelligence](https://www.skills.google/public_profiles/2e118d63-915a-4028-b667-9e57af719b6f/badges/17007714) (Google)
-- [Using the Google Cloud Speech API](https://www.credly.com/badges/52fce0ec-cf77-41a4-9614-483915a5d550/linked_in_profile) (Google)
-- [Analyze Speech and Language with Google APIs](https://www.credly.com/badges/7fd1f2cd-1b11-4909-9694-b68690c42a5c/linked_in_profile) (Google)
-- [Belajar Dasar Visualisasi Data](https://www.dicoding.com/certificates/ERZREV30QXYV) (Dicoding Indonesia)
-
----
-
-## GitHub Stats
-
-<div align="center">
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=fiksdevploper&theme=tokyonight-duo&hide_border=true">
-  <img alt="GitHub contribution streak for fiksdevploper: current streak, total contributions, and longest streak" src="https://streak-stats.demolab.com/?user=fiksdevploper&theme=default&hide_border=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=fiksdevploper&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=fiksdevploper&mode=dark&v=2026-11-11" width="100%" alt="About Muhammad Fikri: Computer Science Student | Machine Learning &amp;amp; Data Science Enthusiast | Building intelligent systems to shape the future" />
 </picture>
 
-</div>
+<a href="https://github.com/fiksdevploper/machine-learning_model-deteksi-kangker"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=fiksdevploper&i=0&r=machine-learning_model-deteksi-kangker&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=fiksdevploper&i=0&r=machine-learning_model-deteksi-kangker&mode=dark&v=2026-11-11" width="49%" alt="machine-learning_model-deteksi-kangker: project machine learning deteksi penyakit kangker menggunakan algoritma Support Vector Machine(SVM)" /></picture></a> <a href="https://github.com/fiksdevploper/machinelearning-clustering-project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=fiksdevploper&i=1&r=machinelearning-clustering-project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=fiksdevploper&i=1&r=machinelearning-clustering-project&mode=dark&v=2026-11-11" width="49%" alt="machinelearning-clustering-project: project machine learning clustering" /></picture></a>
+<a href="https://github.com/fiksdevploper/machinelearning-diabets-project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=fiksdevploper&i=2&r=machinelearning-diabets-project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=fiksdevploper&i=2&r=machinelearning-diabets-project&mode=dark&v=2026-11-11" width="49%" alt="machinelearning-diabets-project: Project deteksi diabets menggunakan machine learning " /></picture></a> <a href="https://github.com/fiksdevploper/machinelearning-regresi-project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=fiksdevploper&i=3&r=machinelearning-regresi-project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=fiksdevploper&i=3&r=machinelearning-regresi-project&mode=dark&v=2026-11-11" width="49%" alt="machinelearning-regresi-project: project machine learning prediksi banjir bandang menggunakan algoritma linear regresi" /></picture></a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=fiksdevploper&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=fiksdevploper&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, HTML, JavaScript, PHP, CSS, Java" />
+</picture>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=fiksdevploper&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=fiksdevploper&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-> *"Models don't lie, but data can. Clean it first."*
+<a href="https://github.com/fiksdevploper">GitHub</a>
 
-</div>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fiksdevploper">GitSkins</a></sub>
